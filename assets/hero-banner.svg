@@ -1,0 +1,47 @@
+<svg viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-labelledby="heroTitle heroDesc" xmlns="http://www.w3.org/2000/svg">
+  <title id="heroTitle">Clinistry AI Medical Receptionist (Aura Voice MD v11) — 24/7 Live Clinic Voice, Calendar OS, 5-Consent ESIGN &amp; FHIR R4</title>
+  <desc id="heroDesc">60-second *71/*92 zero-IT phone forwarding, 1-line website widget, bilingual English and Spanish full-duplex voice, Google Calendar v3 sync, and month-to-month HIPAA BAA.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fcfcfb"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="sapphireGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#005eb8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="380" rx="24" fill="url(#bgGrad)" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="44" y="38" width="286" height="32" rx="16" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+  <circle cx="64" cy="54" r="5" fill="#059669"/>
+  <text x="78" y="59" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="12.5" font-weight="700" fill="#005eb8">LIVE 24/7 · ZERO-PHI SANDBOX &amp; HIPAA BAA</text>
+
+  <text x="44" y="122" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="44" font-weight="700" letter-spacing="-1.1" fill="#0f172a">Clinistry AI Medical Receptionist</text>
+  <text x="44" y="164" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="20.5" font-weight="500" fill="#334155">Aura Voice MD v11 — Full-Duplex Bilingual Clinic Voice, Calendar OS, 5-Consent ESIGN &amp; FHIR R4</text>
+
+  <text x="44" y="210" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="15.5" fill="#475569">Keep your existing clinic phone number (*71 / *92 in 60s) or embed on any clinic site in 1 line of HTML.</text>
+  <text x="44" y="236" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="15.5" fill="#475569">36 front-desk workflows · §8 911/988 emergency guard · CPT/LCD pre-check · .CLINISTRYAURAINTAKE → Scribe.</text>
+
+  <rect x="44" y="274" width="334" height="62" rx="14" fill="url(#sapphireGrad)"/>
+  <text x="68" y="301" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="12.5" font-weight="600" fill="#e0f2fe">LIVE BROWSER VOICE &amp; CALENDAR</text>
+  <text x="68" y="323" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="17" font-weight="700" fill="#ffffff">clinistryhealth.com/ai-receptionist</text>
+
+  <rect x="396" y="274" width="302" height="62" rx="14" fill="#ffffff" stroke="#005eb8" stroke-width="2"/>
+  <text x="420" y="301" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="12.5" font-weight="700" fill="#005eb8">24/7 AUTOMATED TEST LINE</text>
+  <text x="420" y="323" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="18" font-weight="700" fill="#0f172a">+1 (910) 983-2572</text>
+
+  <rect x="716" y="274" width="440" height="62" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="740" y="301" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="12.5" font-weight="700" fill="#047857">100% SELF-SERVE · MONTH-TO-MONTH HIPAA BAA</text>
+  <text x="740" y="323" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="16" font-weight="700" fill="#0f172a">From $119.20/mo w/ AURAFOUNDER20 ($149 list)</text>
+
+  <g transform="translate(860, 40)">
+    <rect x="0" y="0" width="296" height="196" rx="18" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="20" y="32" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="13" font-weight="700" fill="#005eb8">v11 FRONT-DESK TELEMETRY</text>
+    <line x1="20" y1="44" x2="276" y2="44" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="20" y="72" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="14" font-weight="600" fill="#0f172a">• Turn Latency: &lt; 400 ms Duplex</text>
+    <text x="20" y="98" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="14" font-weight="600" fill="#0f172a">• 5-Consent ESIGN + E911 Gate</text>
+    <text x="20" y="124" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="14" font-weight="600" fill="#0f172a">• Google Calendar v3 + .ics Sync</text>
+    <text x="20" y="150" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="14" font-weight="600" fill="#0f172a">• Referral Fax → 1-Tap SMS Book</text>
+    <text x="20" y="176" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="14" font-weight="600" fill="#047857">• Zero Audio Stored · Zero Lock-In</text>
+  </g>
+</svg>
